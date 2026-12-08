@@ -1,0 +1,6 @@
+{
+  "name": "สมุดบัญชีประจำวัน — Daily Expense Tracker",
+  "description": "แอปพลิเคชันบัญชีรายรับ-รายจ่ายประจำวัน บันทึกง่าย คำนวณยอดคงเหลืออัตโนมัติ พร้อมกราฟวิเคราะห์และส่งออก Excel/PDF",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
